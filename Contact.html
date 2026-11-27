@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+         <nav>
+            <ul>
+                <li><a href="index.html" class="logo1">Accueil</a></li>
+                <li><a href="competences.html" class="logo1">Competences</a></li>
+                <li><a href="Réalisations.html" class="logo1">realisations</a></li>
+                <li><a href="contact.html" class="logo1">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="contact">
+            <h1>Contactez-moi</h1>
+            <p>Vous pouvez me contacter en remplissant ce formulaire : </p>
+            <form id="contactForm" action="#" method="post">
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" required>
+                <span class="erreur" id="erreurNom"></span>
+                <label for="prenom">Prénom :</label>
+                <input type="text" id="prenom" name="prenom" required>
+                <span class="erreur" id="erreurPrenom" ></span>
+                <label for="email">Email :</label>
+                <input type="text" id="email" name="email" required>
+                <span class="erreur" id="erreurEmail"></span>
+                <label for="objet">Objet :</label>
+                <select name="objet" id="objet" required>
+                    <option value="Question">Question</option>
+                    <option value="Autre">Autre</option>
+                </select>
+                <span class="erreur" id="erreurObjet"></span>
+                <label for="message">Message</label>
+                <textarea name="message" id="message" rows="5" required></textarea>
+                <span class="erreur" id="erreurMessage"></span>
+                <button type="submit">Envoyer</button>
+                <p id="successMessage"></p>
+            </form>
+        </section>
+    </main>
+
+    
+</body>
+</html>
